@@ -1,8 +1,8 @@
 # Tutorial - Como utilizar javascript para alterar uma imagem no html
 
-* criar um arquivo index.html
+* crie um arquivo index.html
 
-* adicionar as tags iniciais do html ou escrever html:5 
+* adicione  tags iniciais do html ou escrever html:5 
 
 exemplo:
 
