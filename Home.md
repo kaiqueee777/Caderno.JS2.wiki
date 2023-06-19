@@ -52,9 +52,9 @@ exemplo:
 
 Outra forma de fazer isso:
 
-criar um arquivo index.html
+crie um arquivo index.html
 
-adicionar as tgs iniciais do html ou escrever html:5 se preferir
+adicione as tags iniciais do html ou escrever html:5 se preferir
 
 exemplo:
 
