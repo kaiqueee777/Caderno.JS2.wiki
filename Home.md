@@ -1,8 +1,6 @@
-# Tutorial - Como utilizar javascript para alterar uma imagem no html.
+1.criar um arquivo index.html
 
-criar um arquivo index.html
-
-adicionar as tgs iniciais do html ou escrever html:5 se preferir
+2.adicionar as tgs iniciais do html ou escrever html:5 se preferir
 
 exemplo:
 
@@ -28,7 +26,7 @@ exemplo:
 
 </html> 
 
-Adicionar uma imagem no código html Exemplo:
+3.Adicionar uma imagem no código html Exemplo:
 <body>
 
 <img id="myImage" src="img/led-of.png">
