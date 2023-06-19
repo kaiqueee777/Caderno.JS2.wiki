@@ -1,8 +1,8 @@
 # Tutorial - Como utilizar javascript para alterar uma imagem no html
 
-1.criar um arquivo index.html
+* criar um arquivo index.html
 
-2.adicionar as tgs iniciais do html ou escrever html:5 se preferir
+* adicionar as tgs iniciais do html ou escrever html:5 se preferir
 
 exemplo:
 
@@ -28,14 +28,14 @@ exemplo:
 
 `</html> `
 
-3.Adicionar uma imagem no código html Exemplo:
+* Adicionar uma imagem no código html Exemplo:
 `<body>`
 
 `<img id="myImage" src="img/led-of.png">`
 
 `</body>`
 
-4.Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo:
+* Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo:
 ` <body>`
 
 `<button type="button" id="alter">texto do botão</button> `
@@ -44,7 +44,7 @@ exemplo:
 
 `</body>`
 
-5.Adicionar a função aos botões para alterar as imagens Exemplo:
+* Adicionar a função aos botões para alterar as imagens Exemplo:
 
 `<button type="button" id="alter" onclick="on()">Acenda a luz</button><br>`
 
@@ -87,7 +87,7 @@ Adicionar uma imagem no código html Exemplo:
 
 `</body>`
 
-6.Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: `<body>`
+* Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: `<body>`
 
 `<button type="button" id="alter">texto do botão</button> `
 
@@ -102,7 +102,7 @@ Criar um arquivo script.js e likar o arquivo no código html exemplo:
 
 `</body>`
 
-7.criar duas funções javascript uma para cada botão exemplo:
+* criar duas funções javascript uma para cada botão exemplo:
 
 `function on() {`
 
@@ -113,7 +113,7 @@ Criar um arquivo script.js e likar o arquivo no código html exemplo:
 }
 
 criar uma função que mude a imagem e outra que volte ela ao normal Exemplo:
-function on (){
+`function on (){`
 
 `document.getElementById('myImage').src='img/led-on.png'`
 }
@@ -123,7 +123,7 @@ function of(){
 `document.getElementById('myImage').src='img/led-of.png'`
 }
 
-8.agora falta apenas linkara as funções com o botão no codigo html exemplo:
+* agora falta  linkara as funções com o botão no codigo html exemplo:
 
 `<body>`
 
