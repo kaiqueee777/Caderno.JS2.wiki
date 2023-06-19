@@ -2,7 +2,7 @@
 
 * criar um arquivo index.html
 
-* adicionar as tgs iniciais do html ou escrever html:5 se preferir
+* adicionar as tags iniciais do html ou escrever html:5 
 
 exemplo:
 
@@ -28,14 +28,14 @@ exemplo:
 
 `</html> `
 
-* Adicionar uma imagem no código html Exemplo:
+* Adicione uma imagem no código html Exemplo:
 `<body>`
 
 `<img id="myImage" src="img/led-of.png">`
 
 `</body>`
 
-* Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo:
+* Crie dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo:
 ` <body>`
 
 `<button type="button" id="alter">texto do botão</button> `
@@ -44,7 +44,7 @@ exemplo:
 
 `</body>`
 
-* Adicionar a função aos botões para alterar as imagens Exemplo:
+* Adicione a função dos botões para poder alterar as imagens Exemplo:
 
 `<button type="button" id="alter" onclick="on()">Acenda a luz</button><br>`
 
@@ -80,14 +80,14 @@ exemplo:
 
 `</html> `
 
-Adicionar uma imagem no código html Exemplo:
+Adicione uma imagem no código html Exemplo:
 `<body>`
 
 `<img id="myImage" src="img/led-of.png">`
 
 `</body>`
 
-* Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: `<body>`
+* Crie dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: `<body>`
 
 `<button type="button" id="alter">texto do botão</button> `
 
@@ -95,14 +95,14 @@ Adicionar uma imagem no código html Exemplo:
 
 `</body>`
 
-Criar um arquivo script.js e likar o arquivo no código html exemplo:
+Crie um arquivo script.js e linkar o arquivo no código html exemplo:
 `<body>`
 
 `<script src="java.js"></script>`
 
 `</body>`
 
-* criar duas funções javascript uma para cada botão exemplo:
+* crie duas funções javascript uma para cada botão exemplo:
 
 `function on() {`
 
@@ -112,7 +112,7 @@ Criar um arquivo script.js e likar o arquivo no código html exemplo:
 
 }
 
-criar uma função que mude a imagem e outra que volte ela ao normal Exemplo:
+crie uma função que mude a imagem e outra que volte ela ao normal Exemplo:
 `function on (){`
 
 `document.getElementById('myImage').src='img/led-on.png'`
@@ -123,7 +123,7 @@ function of(){
 `document.getElementById('myImage').src='img/led-of.png'`
 }
 
-* agora falta  linkara as funções com o botão no codigo html exemplo:
+* agora  só falta  linkar as funções com o botão no codigo html exemplo:
 
 `<body>`
 
