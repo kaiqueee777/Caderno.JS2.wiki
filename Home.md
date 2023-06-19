@@ -58,57 +58,57 @@ adicionar as tgs iniciais do html ou escrever html:5 se preferir
 
 exemplo:
 
-<!DOCTYPE html>
+`<!DOCTYPE html>`
 
-<html lang="en">
+`<html lang="en">`
 
-<head>
+`<head>`
 
-<meta charset="UTF-8">
+`<meta charset="UTF-8">`
 
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
+`<meta http-equiv="X-UA-Compatible" content="IE=edge">`
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+`<meta name="viewport" content="width=device-width, initial-scale=1.0">`
 
-<title>Document</title>
+`<title>Document</title>`
 
-</head>
+`</head>`
 
-<body>
+`<body>`
 
-</body>
+`</body>`
 
-</html> 
+`</html> `
 
 Adicionar uma imagem no código html Exemplo:
-<body>
+`<body>`
 
-<img id="myImage" src="img/led-of.png">
+`<img id="myImage" src="img/led-of.png">`
 
-</body>
+`</body>`
 
-4.Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: <body>
+4.Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: `<body>`
 
-<button type="button" id="alter">texto do botão</button> 
+`<button type="button" id="alter">texto do botão</button> `
 
-<button type="button" id="volt">texto do botão</button> 
+`<button type="button" id="volt">texto do botão</button> `
 
-</body>
+`</body>`
 
 Criar um arquivo script.js e likar o arquivo no código html exemplo:
-<body>
+`<body>`
 
-<script src="java.js"></script>
+`<script src="java.js"></script>`
 
-</body>
+`</body>`
 
 6.criar duas funções javascript uma para cada botão exemplo:
 
-function on() {
+`function on() {`
 
-}
+`}`
 
-function of() {
+`function of() {`
 
 }
 
@@ -125,10 +125,10 @@ function of(){
 
 8.agora falta apenas linkara as funções com o botão no codigo html exemplo:
 
-<body>
+`<body>`
 
-<button type="button" id="m" onclick="on()">Acenda a luz</button>
+`<button type="button" id="m" onclick="on()">Acenda a luz</button>`
 
-<button type="button" id="b" onclick="of()">Apague a luz</button>
+`<button type="button" id="b" onclick="of()">Apague a luz</button>`
 
-</body>
+`</body>`
