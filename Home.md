@@ -46,9 +46,9 @@ exemplo:
 
 5.Adicionar a função aos botões para alterar as imagens Exemplo:
 
-<button type="button" id="alter" onclick="on()">Acenda a luz</button><br>
+`<button type="button" id="alter" onclick="on()">Acenda a luz</button><br>`
 
-<button type="button" id="volt" onclick="of()">Apague a luz</button>
+`<button type="button" id="volt" onclick="of()">Apague a luz</button>`
 
 Outra forma de fazer isso:
 
