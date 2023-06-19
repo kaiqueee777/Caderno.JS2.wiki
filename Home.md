@@ -29,19 +29,20 @@ exemplo:
 `</html> `
 
 3.Adicionar uma imagem no código html Exemplo:
-<body>
+`<body>`
 
-<img id="myImage" src="img/led-of.png">
+`<img id="myImage" src="img/led-of.png">`
 
-</body>
+`</body>`
 
-4.Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: <body>
+4.Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo:
+` <body>`
 
-<button type="button" id="alter">texto do botão</button> 
+`<button type="button" id="alter">texto do botão</button> `
 
-<button type="button" id="volt">texto do botão</button> 
+`<button type="button" id="volt">texto do botão</button> `
 
-</body>
+`</body>`
 
 5.Adicionar a função aos botões para alterar as imagens Exemplo:
 
