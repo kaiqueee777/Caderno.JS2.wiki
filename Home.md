@@ -87,7 +87,7 @@ Adicionar uma imagem no código html Exemplo:
 
 `</body>`
 
-4.Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: `<body>`
+6.Criar dois botão no html .Sendo que um servira para trocar a imagem e um para retorna-la ao formato original exemplo: `<body>`
 
 `<button type="button" id="alter">texto do botão</button> `
 
@@ -102,7 +102,7 @@ Criar um arquivo script.js e likar o arquivo no código html exemplo:
 
 `</body>`
 
-6.criar duas funções javascript uma para cada botão exemplo:
+7.criar duas funções javascript uma para cada botão exemplo:
 
 `function on() {`
 
